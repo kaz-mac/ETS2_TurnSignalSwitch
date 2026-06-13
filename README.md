@@ -14,7 +14,7 @@ Euro Truck Simulator 2 ハンコン用ウィンカー & レバー
 
 ## 3D Print Models
 
-https://www.thingiverse.com/kaz3d/designs
+https://www.thingiverse.com/thing:7368750
 
 ## How to Make
 
